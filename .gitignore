@@ -1,1 +1,12 @@
 build
+
+# LLM 模型权重与校验标记（GB 级，不入库）
+*.rkllm
+*.rkllm.ok
+
+# 升级运行时留下的备份
+*.bak
+
+# 调试工具编译产物
+tools/zmq_inject
+tools/zmq_handshake
